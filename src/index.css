@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #07080c; }
+a { color: #2ad6ee; text-decoration: none; }
+a:hover { color: #8ceaf7; }
+button { font-family: 'Space Grotesk', Helvetica, sans-serif; color: #12141a; }
+input[type=range] { -webkit-appearance: none; appearance: none; background: transparent; }
+input[type=range]::-webkit-slider-runnable-track { height: 2px; background: #c9cdd3; }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 1px solid #12141a; margin-top: -5px; }
+input[type=range]::-moz-range-track { height: 2px; background: #c9cdd3; }
+input[type=range]::-moz-range-thumb { width: 11px; height: 11px; border-radius: 50%; background: #fff; border: 1px solid #12141a; }
+
+.hov:hover { background: #12141a !important; color: #fff !important; }
+.lib { display: flex; align-items: center; gap: 7px; border: 1px solid #d7dade; background: #fff; border-radius: 6px; padding: 5px 7px; font-size: 9.5px; font-weight: 600; letter-spacing: .05em; cursor: pointer; text-align: left; }
+.lib:hover { border-color: #12141a; background: #f4f5f7; }
+
+@keyframes cpPulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+.loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: #07080c; z-index: 20;
+  font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .32em; color: rgba(255,255,255,.5); animation: cpPulse 1.6s ease-in-out infinite; }
